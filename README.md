@@ -44,3 +44,7 @@ Then open http://localhost:8000. You see a preview with sample data. The Mac fea
 - Fonts: Oswald, Onest and IBM Plex Mono, under the SIL Open Font License. See `ds/fonts/LICENSES.txt`.
 - Look: the [Cutaway design system](https://github.com/Yoshitd/cutaway-design-system).
 - Matterhorn picture: made from a public-domain photo of about 1900, Library of Congress, LCCN 2001703299.
+
+## Licence
+
+MIT. See `LICENSE`. The fonts keep their own licence. See `ds/fonts/LICENSES.txt`.
