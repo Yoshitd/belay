@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Belay</title>
+<meta name="claude:search" content="Belay is a control room for Claude Code agents on the Mac. You start several agents, see what each one is doing, allow or refuse the commands they ask for, have one agent review another's work and bring the good changes into your project. Every agent is drawn as a climbing rope with a knot for each step. A dark blue window with pink accents and torn paper details, a bit like a task board beside a code review tool.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="ds/tokens.css">
+<link rel="stylesheet" href="ds/cutaway.css">
+<link rel="stylesheet" href="kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="application/json" id="claude-artifacts-manifest">{"permissions":["full-access","notifications","menu-bar","shortcuts"]}</script>
+</head>
+<body class="ct" data-theme="midnight">
+<div class="k-app">
+  <div class="k-strip" id="strip" hidden></div>
+  <div class="b-charge" id="charge" role="status" hidden></div>
+  <header class="b-bar k-drag">
+    <h1>Belay</h1>
+    <p id="counts" role="status"></p>
+    <button class="ct-btn k-sm" type="button" id="new">New Agent</button>
+    <button class="k-icon" type="button" id="settings-open" aria-label="Settings" title="Settings"></button>
+  </header>
+  <main class="b-main" id="main" data-pane="board">
+    <nav class="b-board" id="board" aria-label="Agents"></nav>
+    <section class="b-one" id="one" aria-label="Agent"></section>
+    <div class="b-cover" id="cover"><p class="ct-note" id="opening" role="status">Looking for your agents.</p></div>
+  </main>
+</div>
+<dialog class="ct" id="dialog"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
